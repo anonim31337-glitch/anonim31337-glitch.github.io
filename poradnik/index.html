@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Najmocniejsze modele AI za darmo — Seedance + obrazy klasy Midjourney</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F2E9; --card:#FFFFFF; --ink:#2B2723; --muted:#6E665C;
+    --teal:#159C82; --teal-deep:#0E7A65;
+    --plum:#7A4EA8; --plum-deep:#5E3786;
+    --honey:#E8923A; --honey-soft:#FBE7CC;
+    --line:#E7DFD2; --shadow:0 6px 22px rgba(43,39,35,.08); --r:20px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Atkinson Hyperlegible",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    font-size:20px;line-height:1.6;}
+  .wrap{max-width:700px;margin:0 auto;padding:24px 20px 64px}
+  h1,h2,h3{font-family:"Baloo 2","Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--teal-deep)}
+
+  .hero{background:linear-gradient(160deg,#fffdf8 0%,#fdf3e6 100%);
+    border:2px solid var(--line);border-radius:28px;padding:34px 26px 30px;box-shadow:var(--shadow);text-align:center;}
+  .clap{font-size:46px;line-height:1;display:inline-block;margin-bottom:6px}
+  .hero h1{font-size:33px;font-weight:800;letter-spacing:-.3px}
+  .hero p.lead{font-size:20px;color:var(--muted);margin:14px 0 20px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .chip{background:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 16px;
+    font-weight:700;font-size:17px;color:var(--teal-deep);font-family:"Baloo 2",sans-serif;}
+
+  section{margin-top:30px}
+  .kicker{font-family:"Baloo 2",sans-serif;font-weight:700;text-transform:uppercase;
+    letter-spacing:1.5px;font-size:15px;margin-bottom:8px;color:var(--honey)}
+  h2{font-size:26px;font-weight:700;margin-bottom:10px}
+  p{margin:0 0 14px}
+
+  .plain{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:22px 22px 8px;box-shadow:var(--shadow);}
+
+  .honest{background:var(--honey-soft);border:2px solid #EBC79A;border-radius:var(--r);padding:22px 24px;}
+  .honest h2{color:#9A5A18}
+  .honest ul{margin:6px 0 0;padding-left:0;list-style:none}
+  .honest li{padding:8px 0 8px 34px;position:relative;border-top:1px dashed #E3BD8C}
+  .honest li:first-child{border-top:none}
+  .honest li::before{content:"\2713";position:absolute;left:0;top:7px;color:var(--honey);font-weight:800;font-family:"Baloo 2",sans-serif;font-size:22px}
+
+  .step{background:var(--card);border:2px solid var(--line);border-radius:var(--r);
+    padding:22px 22px 20px;box-shadow:var(--shadow);margin-bottom:16px;display:flex;gap:18px;align-items:flex-start;}
+  .num{flex:0 0 auto;width:50px;height:50px;border-radius:14px;background:var(--teal);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:26px;box-shadow:0 4px 0 var(--teal-deep);}
+  .imgblock .num{background:var(--plum);box-shadow:0 4px 0 var(--plum-deep)}
+  .step h3{font-size:22px;font-weight:700;margin-bottom:4px}
+  .step p{margin:0;color:var(--muted);font-size:19px}
+
+  .btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-family:"Baloo 2",sans-serif;
+    font-weight:800;font-size:21px;padding:16px 26px;border-radius:16px;margin-top:14px;box-shadow:0 5px 0 var(--teal-deep);transition:transform .08s ease, box-shadow .08s ease;}
+  .btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--teal-deep)}
+  .btn.plum{background:var(--plum);box-shadow:0 5px 0 var(--plum-deep)}
+  .btn.plum:hover{box-shadow:0 3px 0 var(--plum-deep)}
+
+  .idea{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:0;margin-bottom:14px;overflow:hidden}
+  .idea .tag{font-family:"Baloo 2",sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;
+    color:var(--teal-deep);background:#EAF6F2;padding:7px 16px;border-bottom:1px solid var(--line)}
+  .imgblock .idea .tag{color:var(--plum-deep);background:#F2ECF8}
+  .idea .txt{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:15.5px;line-height:1.55;color:#3a3530;padding:14px 18px 4px}
+  .idea .foot{padding:6px 18px 16px}
+  .copy{background:#fff;border:2px solid var(--teal);color:var(--teal-deep);font-family:"Baloo 2",sans-serif;
+    font-weight:700;font-size:16px;padding:9px 16px;border-radius:12px;cursor:pointer;transition:background .12s ease,color .12s ease;}
+  .copy:hover{background:var(--teal);color:#fff}.copy.done{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .imgblock .copy{border-color:var(--plum);color:var(--plum-deep)}
+  .imgblock .copy:hover,.imgblock .copy.done{background:var(--plum);color:#fff;border-color:var(--plum)}
+
+  .secret{background:#13211f;color:#eafff8;border-radius:var(--r);padding:24px 24px 12px;box-shadow:var(--shadow)}
+  .secret h3{color:#fff;font-size:22px;margin-bottom:6px}
+  .secret ul{margin:6px 0 0;padding-left:0;list-style:none}
+  .secret li{padding:10px 0 10px 30px;position:relative;border-top:1px solid rgba(255,255,255,.12);font-size:18px}
+  .secret li:first-child{border-top:none}
+  .secret li::before{content:"\2192";position:absolute;left:0;top:9px;color:#3ad6b3;font-weight:800}
+  .secret code{font-family:"JetBrains Mono",monospace;font-size:15px;background:rgba(255,255,255,.1);padding:2px 7px;border-radius:6px;color:#bff7e8}
+
+  .note{background:#fff;border-left:6px solid var(--teal);border-radius:12px;padding:16px 18px;color:var(--muted)}
+  .note.warn{border-left-color:var(--honey)}
+  .note strong{color:var(--ink)}
+  .eng{color:var(--muted);font-size:16px;margin:-4px 0 12px}
+
+  .divider{height:2px;background:var(--line);border:none;margin:38px 0 0;border-radius:2px}
+  footer{text-align:center;margin-top:42px;color:var(--muted);font-size:17px}
+  footer .heart{font-family:"Baloo 2",sans-serif;font-weight:700;color:var(--ink);font-size:19px}
+  :focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+
+  @media (max-width:480px){
+    body{font-size:19px}.hero h1{font-size:26px}.wrap{padding:18px 16px 56px}
+    .step{gap:14px;padding:18px 16px}.num{width:44px;height:44px;font-size:23px}
+    .idea .txt{font-size:14.5px}
+  }
+  @media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="clap">&#127916;</div>
+    <h1>Najmocniejsze AI &mdash; za darmo</h1>
+    <p class="lead">Filmiki na modelu <strong>Seedance</strong> i obrazy w jakości <strong>Midjourney</strong>. Te „mocne" modele, których nie ma w ChatGPT ani Gemini &mdash; z gotowymi, kinowymi promptami, żeby od razu robić rzeczy z najwyższej półki.</p>
+    <div class="chips">
+      <span class="chip">Za 0 zł</span>
+      <span class="chip">Bez karty</span>
+      <span class="chip">Poziom pro</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="plain">
+      <p style="font-size:21px"><strong>Jak to działa?</strong></p>
+      <p>Tak jak ChatGPT czy Gemini &mdash; wpisujesz opis, a model tworzy film albo obraz. Różnica: tu siedzą <strong>najmocniejsze modele na świecie</strong>, za darmo. A o jakości decyduje prompt &mdash; dlatego niżej masz gotowe, zaawansowane przykłady do skopiowania.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="honest">
+      <h2>Za darmo &mdash; i uczciwie</h2>
+      <ul>
+        <li>Codziennie dostajesz darmową pulę &mdash; starcza na <strong>kilka generacji dziennie</strong>.</li>
+        <li>Na wersji darmowej bywa <strong>mały znaczek (watermark)</strong> w rogu.</li>
+        <li>Pula <strong>odnawia się sama następnego dnia</strong>. Wciąż nic nie płacisz.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section>
+    <div class="kicker">Filmiki &middot; model Seedance</div>
+    <h2>Najmocniejszy model do filmów</h2>
+    <p style="color:var(--muted)">Seedance to obecnie najlepszy model wideo &mdash; normalnie płatny. Wchodzisz do niego za darmo przez Dreaminę.</p>
+
+    <div class="step"><div class="num">1</div><div>
+      <h3>Otwórz stronę</h3><p>Kliknij zielony przycisk &mdash; otworzy się Dreamina.</p>
+      <a class="btn" href="https://dreamina.capcut.com/" target="_blank" rel="noopener">Otwórz Dreaminę &rarr;</a>
+    </div></div>
+    <div class="step"><div class="num">2</div><div>
+      <h3>Załóż darmowe konto</h3><p>Przez Google albo e-mailem. Minuta. Bez karty.</p>
+    </div></div>
+    <div class="step"><div class="num">3</div><div>
+      <h3>Wejdź w „AI Video" i wybierz Seedance 2.0</h3><p>Sekcja wideo jest po lewej. W okienku modelu wybierz <strong>Seedance 2.0</strong>.</p>
+    </div></div>
+    <div class="step"><div class="num">4</div><div>
+      <h3>Wklej prompt i ustaw format</h3><p>Skopiuj jeden z gotowców niżej, ustaw format (np. 9:16 pionowy) i długość.</p>
+    </div></div>
+    <div class="step"><div class="num">5</div><div>
+      <h3>„Generuj" i poczekaj minutę</h3><p>Obejrzyj i pobierz. Potem podmieniaj szczegóły i rób kolejne.</p>
+    </div></div>
+  </section>
+
+  <section>
+    <h3 style="font-family:'Baloo 2';font-size:22px;margin-bottom:4px">Zaawansowane prompty &mdash; skopiuj i wklej</h3>
+    <p class="eng">Po angielsku, bo tak modele dają najlepszy efekt. Skopiuj, a szczegóły (miejsce, kolor, postać) podmień na swoje.</p>
+
+    <div class="idea"><div class="tag">Reklama / makro</div>
+      <div class="txt">Single continuous shot, 9:16, 8s. Macro slow dolly-in on a faceted perfume bottle on wet black glass, soft rim light tracing the edges, fine dust drifting through a shaft of light, condensation sliding down the glass. Premium commercial look, ARRI ALEXA aesthetic, shallow depth of field, refined color grade. avoid static camera, avoid oversaturated colors.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Krajobraz / dron</div>
+      <div class="txt">Sweeping drone shot ascending from a mist-filled valley at sunrise, slowly revealing a vast mountain range, golden light breaking through clouds, long shadows over pine forests, a river glinting far below. National Geographic documentary quality, orchestral grandeur, ultra-smooth motion, 16:9, 15s.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Noir / cyberpunk</div>
+      <div class="txt">A lone figure in a long coat walks away down a rain-soaked alley at night, neon signs reflecting in puddles as streaks of red and teal, steam curling from a manhole, slow dolly following from behind. Film noir meets cyberpunk, high contrast, deep shadows, 35mm grain. avoid static camera, avoid blurry motion.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Akcja / sci-fi</div>
+      <div class="txt">Multi-shot cinematic action, 15s, 16:9. A masked ronin sprints across floating rock islands in a thunderstorm, clouds churning below like an ocean, a colossal winged beast in pursuit. Camera leaps island to island with rapid handheld cuts, rain and sparks flying. Photorealistic, 35mm film quality, dramatic backlight, no cartoon, no 3D.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+  </section>
+
+  <section>
+    <div class="secret">
+      <h3>Sekret wyższego poziomu</h3>
+      <ul>
+        <li>Dodaj <strong>ruch kamery</strong>: <code>slow dolly-in</code>, <code>drone shot</code>, <code>handheld follow</code> &mdash; od razu robi się kinowo.</li>
+        <li>Podaj <strong>styl albo sprzęt</strong>: <code>ARRI ALEXA</code>, <code>35mm film</code>, <code>film noir</code>, <code>Wes Anderson</code> &mdash; model łapie klimat.</li>
+        <li>Na końcu dopisz, <strong>czego unikać</strong>: <code>avoid static camera, avoid oversaturated colors</code>.</li>
+      </ul>
+      <p style="color:#bff7e8;margin-top:12px;font-size:16px">Te trzy dźwignie dzielą „ładny filmik" od materiału z najwyższej półki.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="note"><strong>Skończyła się darmowa pula?</strong> Wróć jutro &mdash; odnowi się sama. Gdyby Dreamina nie działała, ten sam Seedance jest w przeglądarce na <a href="https://soravideo.art/" target="_blank" rel="noopener">SoraVideo.art</a>, bez zakładania konta.</div>
+  </section>
+
+  <hr class="divider" />
+
+  <section class="imgblock">
+    <div class="kicker" style="color:var(--plum)">Obrazy &middot; klasa Midjourney</div>
+    <h2>Obrazy z najwyższej półki &mdash; za darmo</h2>
+
+    <div class="note warn" style="margin-bottom:18px">
+      <strong>Uwaga:</strong> prawdziwe Midjourney jest płatne i nie ma wersji za darmo. Strony obiecujące „darmowe Midjourney" to zwykle pułapki &mdash; <strong>nie wpisuj tam haseł</strong>. Tę samą jakość zrobisz za darmo poniżej &darr;
+    </div>
+
+    <p style="color:var(--muted)">Najlepsza darmowa opcja to <strong>Google ImageFX</strong> (model Imagen) &mdash; wystarczy konto Google, a obrazy wychodzą jak z drogich narzędzi.</p>
+
+    <div class="step"><div class="num">1</div><div>
+      <h3>Otwórz Google ImageFX</h3>
+      <a class="btn plum" href="https://labs.google/fx/tools/image-fx" target="_blank" rel="noopener">Otwórz ImageFX &rarr;</a>
+    </div></div>
+    <div class="step"><div class="num">2</div><div>
+      <h3>Zaloguj się kontem Google</h3><p>Tym samym, co do Gmaila. Bez karty.</p>
+    </div></div>
+    <div class="step"><div class="num">3</div><div>
+      <h3>Wklej prompt i kliknij „Create"</h3><p>Po kilku sekundach masz obrazy do pobrania. Podmieniaj szczegóły i rób kolejne.</p>
+    </div></div>
+
+    <h3 style="font-family:'Baloo 2';font-size:22px;margin:22px 0 4px">Zaawansowane prompty &mdash; skopiuj i wklej</h3>
+    <p class="eng">Po angielsku &mdash; tak modele dają najlepszy efekt.</p>
+
+    <div class="idea"><div class="tag">Kino / krajobraz</div>
+      <div class="txt">Cinematic wide shot of a lone lighthouse on a storm-battered cliff at blue hour, towering waves crashing against the rocks, one warm window glowing, brooding sky, volumetric light, shot on 35mm, ultra-detailed, atmospheric.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Concept art / fantasy</div>
+      <div class="txt">Epic concept art of a floating ancient city among golden sunset clouds, waterfalls spilling off the edges into the sky, tiny airships drifting between marble spires, god rays, dramatic scale, painterly, award-winning illustration.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Portret / studio</div>
+      <div class="txt">Studio portrait of a weathered old fisherman with kind eyes, dramatic Rembrandt lighting, deep shadows, rich texture in skin and a wool sweater, shot on medium format, painterly realism, award-winning photography.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="idea"><div class="tag">Makro / natura</div>
+      <div class="txt">Extreme macro photo of a dew-covered dragonfly on a blade of grass at dawn, iridescent wings refracting rainbow light, dreamy bokeh, razor-sharp detail, National Geographic quality.</div>
+      <div class="foot"><button class="copy" type="button">Skopiuj</button></div></div>
+
+    <div class="note" style="border-left-color:var(--plum);margin-top:6px">
+      <strong>Wolisz jedną stronę do wszystkiego?</strong> Dreamina (ta od filmików) też robi obrazy za darmo &mdash; wejdź w sekcję obrazów zamiast wideo.
+    </div>
+  </section>
+
+  <footer>
+    <p class="heart">To te same modele, których używają twórcy z milionami wyświetleń.</p>
+    <p>Teraz masz je za darmo. Kopiuj, podmieniaj, eksperymentuj.</p>
+  </footer>
+
+</div>
+
+<script>
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.closest('.idea').querySelector('.txt').textContent.trim();
+      var done = function(){var old=btn.textContent;btn.textContent='Skopiowano!';btn.classList.add('done');
+        setTimeout(function(){btn.textContent=old;btn.classList.remove('done');},1600);};
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){fallback(text);done();});
+      } else {fallback(text);done();}
+    });
+  });
+  function fallback(text){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);
+    t.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(t);}
+</script>
+</body>
+</html>
